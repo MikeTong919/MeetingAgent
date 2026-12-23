@@ -1,5 +1,7 @@
 # MeetingAgent
 
+> **Credit:** This repository is a copy of [Anatoliy-Sysoev/MeetingAgent](https://github.com/Anatoliy-Sysoev/MeetingAgent). All credit for the original work goes to its authors and contributors.
+
 [English](README.md) | [Русский](README.ru.md)
 
 Local-first open-source meeting intelligence and project memory tool.
